@@ -258,6 +258,10 @@ The builder creates a different `Porsche.exe` in its private prepared folder by 
 
 Menus and movies retain their source artwork and aspect ratio. Higher race resolutions do not add detail to that artwork. Menus, driving, sound and intro playback have been exercised; complete career progression, every patched car/track and long sessions still need play testing. Internet multiplayer is not established by this port.
 
+## How it was made
+
+The recompilation was done by an AI coding agent under my direction. It adapted the x86-to-C recompiler to this game, wrote the Mac runtime (Metal graphics, sound, input) and the Builder, and checked the result with scripted test runs.
+
 ## Legal and notices
 
 Everything derived from your game copy is generated locally on your Mac and is never part of this repository.
